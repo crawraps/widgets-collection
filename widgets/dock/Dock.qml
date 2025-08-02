@@ -40,6 +40,8 @@ Scope {
       property var modelData
       screen: modelData
 
+      exclusionMode: ExclusionMode.Ignore   
+
       function getAnchor(pos) { return Boolean(config.data.position == pos || config.data.margins?.[pos]) }
       anchors {
         left: getAnchor("left")
